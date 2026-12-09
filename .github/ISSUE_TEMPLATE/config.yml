@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 开发日志与公告 / Dev Log & News
+    url: https://www.huyicun.cloud/theword/
+    about: 查看最新开发进展与发布公告 / Read dev logs and release announcements
+  - name: 百度贴吧讨论帖 / Baidu Tieba Thread
+    url: https://tieba.baidu.com/p/11151924358
+    about: 中文玩家社区讨论与反馈 / Chinese community discussion and feedback
+  - name: 开源工程工具链 / Open-Source Toolkit Issues
+    url: https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit/issues
+    about: 仅限 twkit CLI、地图管线与工程手册相关问题 / Issues for twkit CLI, map pipeline, and handbook only

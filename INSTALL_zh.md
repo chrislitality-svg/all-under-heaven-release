@@ -1,19 +1,20 @@
 # 安装指南（中文）
 
-「天下大同 All Under Heaven」目前支持 macOS 上的 Steam 版《Total War: ATTILA》（Feral 移植）。本文中 `<…>` 为占位符，脚本与路径的最终名称以发布包内说明为准。
+「天下大同 All Under Heaven」目前支持 macOS 上的 Steam 版《Total War: ATTILA》（Feral 移植）。
 
 ## 一、准备
 
-1. 一台 macOS 电脑（只支持 Apple 芯片机型：模组的地图补丁按游戏的 arm64 版写，Intel Mac 不能用）。
-2. 在 Steam 上安装《Total War: ATTILA》macOS 版，并至少运行一次到主菜单（让系统生成用户目录）。适配的游戏版本：1.6.1（内部版本 480285.103778）。
-3. 从 GitHub Release 下载模组发布包（zip 压缩包）：https://github.com/chrislitality-svg/all-under-heaven-release/releases。网站（<https://www.huyicun.cloud/theword/>）与贴吧帖（<https://tieba.baidu.com/p/11151924358>）会同步发布链接；如 GitHub 下载较慢，国内镜像（若有）以网站公告为准。
+1. 一台 macOS 电脑（只支持 Apple 芯片机型：模组的地图补丁按游戏的 `arm64` 版写，Intel Mac 不能用）。
+2. 在 Steam 上安装《Total War: ATTILA》macOS 版，并至少运行一次到主菜单（让系统生成用户目录）。适配的游戏版本：`1.6.1`（内部版本 `480285.103778`）。
+3. **订阅创意工坊中文补丁**：在 Steam 创意工坊订阅 [`patch_cn`（1694572373）](https://steamcommunity.com/sharedfiles/filedetails/?id=1694572373) 与 [`mods_cn_jlfont`（1463330229）](https://steamcommunity.com/sharedfiles/filedetails/?id=1463330229)，并等待 Steam 下载完成。
+4. 从 [GitHub Release](https://github.com/chrislitality-svg/all-under-heaven-release/releases) 下载模组发布包（`AllUnderHeaven-0.1.0.zip`，约 `1.54 GiB`）；网站（<https://www.huyicun.cloud/theword/>）与贴吧帖（<https://tieba.baidu.com/p/11151924358>）会同步发布链接。下载后可用终端运行 `shasum -a 256 -c AllUnderHeaven-0.1.0.zip.sha256` 校验完整性。
 
 ## 二、安装
 
 1. 把 zip 解压到一个单独的文件夹（例如「下载」里的新文件夹）。**不要**把模组文件放进游戏安装目录。
-2. 双击发布包里的 **`install.command`**。脚本会把模组文件安装到 macOS 版游戏的用户模组数据目录（具体路径见发布包内说明），全程不修改游戏本体文件。
-   - 若系统提示「无法打开……因为无法验证开发者」：**右键点击**该脚本 → 「打开」→ 再点「打开」；或到 系统设置 → 隐私与安全性，找到对应提示点「仍要打开」。【发布包若经签名与公证，此步可能不需要】
-3. 安装完成后，以后都用 **「启动天下大同.command」**（桌面或发布包内）启动游戏，不要直接从 Steam 启动——直接启动不会加载模组的地图扩展组件。
+2. 双击发布包里的 **`install.command`**。脚本会把模组文件安装到独立目录 `~/Library/Application Support/AllUnderHeaven`，并自动从 Steam 创意工坊复制两个中文补丁，全程不修改游戏本体文件。
+   - 若系统提示「无法打开……因为无法验证开发者」：**右键点击**该脚本 → 「打开」→ 再点「打开」；或到 系统设置 → 隐私与安全性，找到对应提示点「仍要打开」。
+3. 安装完成后，以后都用桌面的 **「启动天下大同 All Under Heaven」**（或包内 `launch.command`）启动游戏，不要直接从 Steam 启动——直接启动不会加载模组的地图扩展组件。
 
 ## 三、首次设置（进游戏后）
 
@@ -36,9 +37,9 @@
 
 | 现象 | 处理 |
 |---|---|
-| 从 Steam 直接启动，进游戏没有变化 | 用「启动天下大同.command」启动；安装后首次运行也要走启动脚本 |
+| 从 Steam 直接启动，进游戏没有变化 | 用桌面「启动天下大同 All Under Heaven」（或 `launch.command`）启动；安装后首次运行也要走启动脚本 |
 | macOS 拦截安装/启动脚本（「无法验证开发者」） | 右键点击脚本 → 「打开」→ 再点「打开」，或到 系统设置 → 隐私与安全性 点「仍要打开」（见第二节） |
-| 游戏更新后模组失效 | <!-- 发布前由用户决定是否保留：版本检查属于公开版方案，11-04 起暂停 --> 版本检查自动停用了扩展组件以防损坏，等模组适配新版 |
+| 游戏更新后模组失效 | 游戏本体如有大版本更新，需等待模组发布对应适配版本 |
 | 存档兼容 | 模组更新后旧存档可能无法继续，请提前留档；卸载模组不影响任何存档；原版战役的存档始终不受影响 |
 | 与其他模组冲突 | 本模组包含地图扩展组件并替换大量战役数据，请勿与其他修改战役地图或大型综合模组同时使用；只玩原版战役的存档与模组互不影响 |
 | 启动或进战役时退出 | 到 ~/Library/Application Support/AllUnderHeaven/xiyu_script.log 查看日志，带着日志到 https://github.com/chrislitality-svg/all-under-heaven-release/issues 或贴吧帖反馈 |

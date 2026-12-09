@@ -11,7 +11,7 @@ A: No. It is completely free, with no paid content of any kind.
 A: Yes — the Steam version of *Total War: ATTILA* for macOS (the Feral port), adapted to version 1.6.1 (build 480285.103778); run the game at least once to the main menu before installing the mod. As for hardware, the mod runs on Apple-silicon Macs only (its map patch targets the game's arm64 build; Intel Macs cannot run it). A resolution of at least 1280×720 is recommended.
 
 **Q: Where do I download it?**
-A: GitHub Release: https://github.com/chrislitality-svg/all-under-heaven-release/releases (this release ships the installer only; source code and build tools will be published (source-available, non-commercial) later). The website (<https://www.huyicun.cloud/theword/>) and the Tieba thread (<https://tieba.baidu.com/p/11151924358>) mirror the links. If GitHub is slow, a China-hosted mirror may be added later — the website will announce it.
+A: Download the installer package from [GitHub Releases](https://github.com/chrislitality-svg/all-under-heaven-release/releases) (the open-source map pipeline and engineering toolkit are published at [`total-war-attila-map-mod-toolkit`](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit)). The website (<https://www.huyicun.cloud/theword/>) and the Tieba thread (<https://tieba.baidu.com/p/11151924358>) mirror the links. If GitHub is slow, a China-hosted mirror may be added later — the website will announce it.
 
 ## Platform
 
@@ -30,7 +30,7 @@ A: The mod's new text is currently Chinese only (the base game's other language 
 ## Installing & running
 
 **Q: How do I install and uninstall?**
-A: See the install guide shipped with the package (INSTALL_en.md). In short: unzip the package → double-click `install.command` to install → always start the game with the "启动天下大同.command" launch script; to uninstall, run `uninstall.command` — the base game and your saves are untouched.
+A: See the install guide shipped with the package ([INSTALL_en.md](INSTALL_en.md)). In short: subscribe to both Chinese Workshop patches → unzip the package → double-click `install.command` to install → always start the game via `启动天下大同 All Under Heaven` on your Desktop (or `launch.command`); to uninstall, run `uninstall.command` — the base game and your saves are untouched.
 
 **Q: macOS says it "cannot open the script because the developer cannot be verified". What now?**
 A: Right-click the script → "Open" → "Open" again; or go to System Settings → Privacy & Security and click "Open Anyway" on the matching notice.
@@ -45,7 +45,7 @@ A: It never modifies base-game files, and neither the installer nor the uninstal
 A: Not recommended. The mod ships a map-extension component and replaces large parts of the campaign data, so it is incompatible with other campaign-map or large overhaul mods (e.g. 1212 AD, a different era). Vanilla-only saves are unaffected either way.
 
 **Q: Chinese text shows as boxes — what should I do?**
-A: You need to subscribe to the Chinese localisation mods on the Steam Workshop first (patch_cn 1694572373 and mods_cn_jlfont 1463330229); the installer picks them up automatically. Both are third-party localisation mods for *Total War: ATTILA* (patch_cn provides the Chinese translation and mods_cn_jlfont the Chinese font); neither is part of this mod. Subscribe to both, let Steam finish downloading them, then run this mod's installer — with both installed, Chinese displays normally.
+A: You need to subscribe to the Chinese localisation mods on the Steam Workshop first ([`patch_cn` 1694572373](https://steamcommunity.com/sharedfiles/filedetails/?id=1694572373) and [`mods_cn_jlfont` 1463330229](https://steamcommunity.com/sharedfiles/filedetails/?id=1463330229)); the installer picks them up automatically. Both are third-party localisation mods for *Total War: ATTILA* (patch_cn provides the Chinese translation and mods_cn_jlfont the Chinese font); neither is part of this mod. Subscribe to both, let Steam finish downloading them, then run this mod's installer — with both installed, Chinese displays normally.
 
 ## In game
 
@@ -79,7 +79,7 @@ A: Unit voice responses in battle follow the faction you play: Central Plains fa
 A: Open an issue at https://github.com/chrislitality-svg/all-under-heaven-release/issues or post in the Tieba thread (<https://tieba.baidu.com/p/11151924358>). For historical matters, citing sources helps — the mod follows a strict "nothing that did not exist in 395 AD" discipline and every report is checked; for crashes and bugs, include the log from ~/Library/Application Support/AllUnderHeaven/xiyu_script.log and steps to reproduce. Rare crashes are not fully ruled out yet — save often.
 
 **Q: How do I contribute translations or anything else?**
-A: This release ships the installer only; source code and build tools (scripts and tools under PolyForm Noncommercial License 1.0.0 (source-available, no commercial use; not OSI open source), the project's own content under CC BY-NC-SA 4.0, music under its own licences) will be published (source-available, non-commercial) later. Translations (e.g. an English version of the text), documentation and testing feedback are all welcome: claim translation items in an issue first, then submit via pull request once the repository is open.
+A: The campaign-map pipeline, `twkit` CLI, and mod engineering handbook are already published at [`total-war-attila-map-mod-toolkit`](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit) (mod-specific scripts follow PolyForm Noncommercial License 1.0.0, the project's own content is CC BY-NC-SA 4.0, and music keeps its own licences). Translations (e.g. an English version of the text), documentation, testing feedback, and toolkit PRs are all welcome: claim translation items in an [issue](https://github.com/chrislitality-svg/all-under-heaven-release/issues) here, or open a pull request on the toolkit repository.
 
 **Q: What licence is the music under?**
 A: This beta ships the first 3 new tracks (East Asian campaign map, East Asian battle, victory), all third-party pieces under CC attribution licences; the other chosen tracks arrive in later versions. Per-track credits and licences are in the shipped CREDITS.md and must be kept as-is.

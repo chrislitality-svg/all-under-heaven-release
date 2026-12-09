@@ -11,7 +11,7 @@
 答：需要一份 Steam 版《Total War: ATTILA》macOS 版（Feral 移植），适配版本 1.6.1（内部版本 480285.103778）；安装模组前请先把游戏至少运行一次到主菜单。机器方面只支持 Apple 芯片机型（地图补丁按游戏 arm64 版写，Intel Mac 不能用）；分辨率建议不低于 1280×720。
 
 **问：在哪里下载？**
-答：GitHub Release：https://github.com/chrislitality-svg/all-under-heaven-release/releases（本版只发安装包，源代码与构建工具之后公开（源码公开、非商用））。网站（<https://www.huyicun.cloud/theword/>）与贴吧帖（<https://tieba.baidu.com/p/11151924358>）会同步发布链接。如 GitHub 下载较慢，今后可能提供国内镜像，以网站公告为准。
+答：在 [GitHub Release](https://github.com/chrislitality-svg/all-under-heaven-release/releases) 下载安装包（开源的地图流水线与工程工具链已发布于 [`total-war-attila-map-mod-toolkit`](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit)）。网站（<https://www.huyicun.cloud/theword/>）与贴吧帖（<https://tieba.baidu.com/p/11151924358>）会同步发布链接。如 GitHub 下载较慢，今后可能提供国内镜像，以网站公告为准。
 
 ## 平台
 
@@ -30,7 +30,7 @@
 ## 安装与运行
 
 **问：怎么安装和卸载？**
-答：见随发布包的安装指南（INSTALL_zh.md）。要点：解压发布包 → 双击 `install.command` 安装 → 以后用「启动天下大同.command」启动游戏；卸载运行 `uninstall.command` 即可，不影响游戏本体与存档。
+答：见随发布包的安装指南（[INSTALL_zh.md](INSTALL_zh.md)）。要点：先订阅创意工坊中文补丁 → 解压发布包 → 双击 `install.command` 安装 → 以后用桌面「启动天下大同 All Under Heaven」（或 `launch.command`）启动游戏；卸载运行 `uninstall.command` 即可，不影响游戏本体与存档。
 
 **问：双击安装脚本时 macOS 提示「无法打开……因为无法验证开发者」，怎么办？**
 答：右键点击该脚本 → 「打开」→ 再点「打开」；或到 系统设置 → 隐私与安全性，找到对应提示点「仍要打开」。
@@ -45,7 +45,7 @@
 答：不建议。本模组包含地图扩展组件并替换大量战役数据，与其他修改战役地图或大型综合模组（如不同年代的 1212）不兼容；只玩原版战役的存档与模组互不影响。
 
 **问：游戏里的中文显示成方框怎么办？**
-答：需要先在 Steam 创意工坊订阅中文补丁（patch_cn 1694572373 与 mods_cn_jlfont 1463330229），安装程序会自动取用。这两个是《全面战争：阿提拉》的第三方汉化模组（patch_cn 为中文翻译、mods_cn_jlfont 为中文字体），都不属于本模组；订阅后请等 Steam 下载完成，再运行本模组的安装程序，两个都装好后，中文即可正常显示。
+答：需要先在 Steam 创意工坊订阅中文补丁（[`patch_cn` 1694572373](https://steamcommunity.com/sharedfiles/filedetails/?id=1694572373) 与 [`mods_cn_jlfont` 1463330229](https://steamcommunity.com/sharedfiles/filedetails/?id=1463330229)），安装程序会自动取用。这两个是《全面战争：阿提拉》的第三方汉化模组（patch_cn 为中文翻译、mods_cn_jlfont 为中文字体），都不属于本模组；订阅后请等 Steam 下载完成，再运行本模组的安装程序，两个都装好后，中文即可正常显示。
 
 ## 游戏中
 
@@ -79,7 +79,7 @@
 答：到 https://github.com/chrislitality-svg/all-under-heaven-release/issues 或贴吧帖（<https://tieba.baidu.com/p/11151924358>）反馈：史实问题最好附上史料出处——模组遵循「395 年不存在的东西不出现」的纪律，反馈都会核对；崩溃和 bug 请附上 ~/Library/Application Support/AllUnderHeaven/xiyu_script.log 里的日志与复现步骤。偶发崩溃尚未完全排除，请勤存档。
 
 **问：怎么参与翻译或贡献？**
-答：本版只发布安装包，源代码与构建工具将在之后公开（脚本与工具为 PolyForm 非商业许可 1.0.0（源码公开、禁止商用，不属于 OSI 定义的开源）、自制内容为 CC BY-NC-SA 4.0，音乐沿用各自许可）。翻译（如英文版文本）、文档、测试反馈都欢迎：翻译可以先在 issue 里认领条目，仓库公开后再通过 Pull Request 提交。
+答：战役地图流水线、`twkit` CLI 与工程手册已开源在 [`total-war-attila-map-mod-toolkit`](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit)（模组发布包内的脚本遵循 PolyForm 非商业许可 1.0.0，自制内容为 CC BY-NC-SA 4.0，音乐沿用各自许可）。翻译（如英文版文本）、文档、测试反馈与工具链 PR 都欢迎：模组内容与翻译可在本仓库 [Issues](https://github.com/chrislitality-svg/all-under-heaven-release/issues) 认领条目，工具链与手册改进请向工具链仓库提交 Pull Request。
 
 **问：模组里用的音乐是什么授权？**
 答：本测试版带首批 3 首新配乐（东亚大地图、东亚战斗、胜利），全部为 CC 署名类授权的第三方曲目；其余已选定的曲目在之后的版本加入。逐首署名与许可见随包的 CREDITS.md，署名须按原样保留。

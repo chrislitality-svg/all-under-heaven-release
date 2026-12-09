@@ -1,19 +1,20 @@
 # Install guide (English)
 
-All Under Heaven (天下大同) currently supports the Steam version of *Total War: ATTILA* (Feral port) on macOS. `<…>` marks placeholders in this document; final script and path names follow the notes inside the release package.
+All Under Heaven (天下大同) currently supports the Steam version of *Total War: ATTILA* (Feral port) on macOS.
 
 ## 1. Prerequisites
 
-1. A macOS computer (Apple silicon only: the map patch targets the game's arm64 build, so Intel Macs cannot run the mod).
-2. *Total War: ATTILA* (macOS version) installed on Steam, run at least once to the main menu (so the user directories exist). Adapted game version: 1.6.1 (build 480285.103778).
-3. Download the mod release package (zip) from GitHub Release: https://github.com/chrislitality-svg/all-under-heaven-release/releases. The website (<https://www.huyicun.cloud/theword/>) and the Tieba thread (<https://tieba.baidu.com/p/11151924358>) mirror the links; if GitHub is slow, a China-hosted mirror (if any) will be announced on the website.
+1. A macOS computer (Apple silicon only: the map patch targets the game's `arm64` build, so Intel Macs cannot run the mod).
+2. *Total War: ATTILA* (macOS version) installed on Steam, run at least once to the main menu (so the user directories exist). Adapted game version: `1.6.1` (build `480285.103778`).
+3. **Subscribe to the Chinese localisation mods on Steam Workshop**: [`patch_cn` (1694572373)](https://steamcommunity.com/sharedfiles/filedetails/?id=1694572373) and [`mods_cn_jlfont` (1463330229)](https://steamcommunity.com/sharedfiles/filedetails/?id=1463330229), and let Steam finish downloading them.
+4. Download the mod release package (`AllUnderHeaven-0.1.0.zip`, `1.54 GiB`) from [GitHub Releases](https://github.com/chrislitality-svg/all-under-heaven-release/releases). The website (<https://www.huyicun.cloud/theword/>) and the Tieba thread (<https://tieba.baidu.com/p/11151924358>) mirror the links. Optionally verify integrity with `shasum -a 256 -c AllUnderHeaven-0.1.0.zip.sha256`.
 
 ## 2. Install
 
 1. Unzip the package into its own folder (e.g. a new folder in Downloads). Do **not** place mod files inside the game installation folder.
-2. Double-click **`install.command`** in the package. The script installs the mod files into the macOS game's user mod data directory (exact path per the notes in the package); it never modifies any base-game file.
-   - If macOS says the developer cannot be verified: **right-click** the script → "Open" → "Open" again; or go to System Settings → Privacy & Security and click "Open Anyway" on the matching notice. 【If the package is signed and notarised, this step may become unnecessary】
-3. After installation, always start the game with **"启动天下大同.command"** (Launch All Under Heaven; on the Desktop or in the package). Do not launch directly from Steam — a direct launch does not load the mod's map-extension component.
+2. Double-click **`install.command`** in the package. The script installs the mod files into `~/Library/Application Support/AllUnderHeaven` and copies both Workshop Chinese patches automatically; it never modifies any base-game file.
+   - If macOS says the developer cannot be verified: **right-click** the script → "Open" → "Open" again; or go to System Settings → Privacy & Security and click "Open Anyway" on the matching notice.
+3. After installation, always start the game with **`启动天下大同 All Under Heaven`** on your Desktop (or `launch.command` in the package). Do not launch directly from Steam — a direct launch does not load the mod's map-extension component.
 
 ## 3. First-run settings (in game)
 
@@ -36,9 +37,9 @@ All Under Heaven (天下大同) currently supports the Steam version of *Total W
 
 | Symptom | Fix |
 |---|---|
-| Launched from Steam, nothing changed | Launch via "启动天下大同.command"; use the launch script for the first run after installing too |
+| Launched from Steam, nothing changed | Launch via `启动天下大同 All Under Heaven` on your Desktop (or `launch.command`); use the launch script for the first run after installing too |
 | macOS blocks the installer/launch script ("cannot be verified") | Right-click the script → "Open" → "Open" again, or System Settings → Privacy & Security → "Open Anyway" (see section 2) |
-| Mod stopped working after a game update | <!-- 发布前由用户决定是否保留：版本检查属于公开版方案，11-04 起暂停 --> The version check disabled the extension to avoid damage; wait for an adapted mod update |
+| Mod stopped working after a game update | Major base-game updates require waiting for an adapted mod release |
 | Save compatibility | Old saves may break across mod updates — back them up first; uninstalling the mod never touches saves; vanilla-campaign saves are never affected |
 | Conflicts with other mods | The mod ships a map-extension component and replaces large parts of the campaign data — do not use it together with other campaign-map or large overhaul mods; vanilla-only saves are unaffected either way |
 | Game quits at launch or on entering a campaign | Check the log at ~/Library/Application Support/AllUnderHeaven/xiyu_script.log and report it at https://github.com/chrislitality-svg/all-under-heaven-release/issues or in the Tieba thread |

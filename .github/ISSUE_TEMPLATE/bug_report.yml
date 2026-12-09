@@ -1,0 +1,46 @@
+name: 问题反馈 / Bug Report
+description: 游戏崩溃、界面异常、地图缺陷或安装启动问题 / Crash, UI bug, map defect, or install/launch issue
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先确认您使用的是最新版本，并已运行模组目录中的 **`collect-logs.command`** 生成桌面日志压缩包。
+        Thanks for reporting! Please attach the log zip created by **`collect-logs.command`** on your Desktop (`天下大同-日志-<time>.zip`).
+  - type: input
+    id: mod_version
+    attributes:
+      label: 模组版本 / Mod Version
+      value: "0.1.0 (Mac)"
+    validations:
+      required: true
+  - type: input
+    id: system_env
+    attributes:
+      label: 设备与系统 / Mac Chip & macOS Version
+      placeholder: "例如 / e.g. MacBook Pro M2 Pro, macOS 15.2, Steam ATTILA 1.6.1"
+    validations:
+      required: true
+  - type: input
+    id: campaign_context
+    attributes:
+      label: 势力与回合数 / Faction & Turn Number
+      placeholder: "例如 / e.g. 晋 / Jin, 第 28 回合 / Turn 28"
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题现象与复现步骤 / What Happened & Steps to Reproduce
+      description: "请说明游玩几分钟后出现问题、具体现象以及可复现的操作步骤 / Minutes in, symptoms, and steps to reproduce."
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: 提交前确认 / Pre-submission Checklist
+      options:
+        - label: 我已附上 collect-logs.command 生成的日志压缩包（含 05-feedback.txt），未上传存档或游戏本体文件 / I attached the log zip (and filled 05-feedback.txt) without uploading base-game files
+          required: false
+        - label: 已确认游玩时关闭或忽略了 Mos 等滚轮/点击改写工具 / Mos or similar mouse utilities were quit or set to ignore ATTILA
+          required: false
+        - label: 已订阅创意工坊中文补丁（patch_cn 1694572373 与 mods_cn_jlfont 1463330229）且已将「头像质量」设为 2D / Subscribed to both Workshop Chinese patches and set Portrait quality to 2D
+          required: false

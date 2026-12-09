@@ -1,0 +1,35 @@
+name: 史实考订与文本建议 / Historical & Text Feedback
+description: 395–450 年史实考据、地名/官职/国号纠错或文本翻译建议 / Historical accuracy (395–450 AD), place/title/state names, or translation
+labels: [history, documentation]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        本模组遵循「公元 395 年不存在的事物原则上不出现」的史料标准，欢迎附上史料出处协助核对。
+        This mod follows a strict 395–450 AD historical discipline — primary source citations are very helpful!
+  - type: input
+    id: target
+    attributes:
+      label: 涉及势力 / 地区 / 事件 / 文本 / Faction, Region, Event, or Text
+      placeholder: "例如 / e.g. 后凉建制、某州郡城名、某事件弹窗"
+    validations:
+      required: true
+  - type: textarea
+    id: current_text
+    attributes:
+      label: 游戏内当前内容 / Current In-Game Content
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 建议修改为 / Suggested Correction
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 史料出处与依据 / Historical Source Citation
+      placeholder: "例如 / e.g. 《晋书》《资治通鉴》《水经注》卷次与原文"
+    validations:
+      required: true
