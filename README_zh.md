@@ -1,148 +1,99 @@
-<p align="center">
-  <img src="img/hero.jpg" alt="《全面战争：阿提拉》天下大同东亚战役地图" width="100%">
-</p>
+# 天下大同 · All Under Heaven
 
-<h1 align="center">天下大同 All Under Heaven</h1>
+**1.0.5E · Steam 创意工坊版** · [English](README.md) / 简体中文
 
-<p align="center">
-  <b>公元 395 年的欧亚大陆，从不列颠到日本——《全面战争：阿提拉》免费大型历史模组。</b><br>
-  24 个新增可选势力 · 500 余个地区 · 覆盖 395–450 年的历史事件与 AI 兴衰演化
-</p>
+《天下大同》把《全面战争：阿提拉》的战役地图从罗马延伸到日本，你可以在公元 395 年选择东晋、柔然或罗马开局。
 
-<p align="center">
-  <a href="README.md">English</a> ·
-  <b>简体中文</b>
-</p>
+![Windows](https://img.shields.io/badge/platform-Windows-0969da)
+[![免费，非商用](https://img.shields.io/badge/mod-Free%20%2F%20Non--Commercial-276749)](CREDITS.md)
+[![补丁源码公开](https://img.shields.io/badge/patch-open--source-6046a8)](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit/tree/main/tools/winmm_proxy)
 
-<p align="center">
-  <a href="https://github.com/chrislitality-svg/all-under-heaven-release/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/chrislitality-svg/all-under-heaven-release?label=download&color=2ea44f"></a>
-  <a href="https://github.com/chrislitality-svg/all-under-heaven-release/releases"><img alt="Total Downloads" src="https://img.shields.io/github/downloads/chrislitality-svg/all-under-heaven-release/total?label=downloads&color=blue"></a>
-  <img alt="Platform" src="https://img.shields.io/badge/platform-macOS%20Apple%20Silicon%20(M1%2B)-333333">
-  <img alt="License" src="https://img.shields.io/badge/mod-Free%20%2F%20Non--Commercial-8a2b1d">
-  <a href="https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit"><img alt="Toolkit" src="https://img.shields.io/badge/toolkit-open--source%20pipeline-2c5282"></a>
-</p>
+![天下大同战役地图上的东亚](img/hero.jpg)
 
----
+## 三步开玩
 
-## 简介
+> [!IMPORTANT]
+> **工坊条目目前仍隐藏。** 工坊版上线后才能订阅和下载启动补丁。新增内容以中文为主，尚无完整英文版。
+>
+> 1. **订阅模组。** 打开 Steam 创意工坊的[天下大同｜世界地图扩展](https://steamcommunity.com/sharedfiles/filedetails/?id=3854234806)，点“订阅”，等 Steam 下载完成。
+> 2. **下载启动补丁。** 打开 [GitHub 发布页](https://github.com/chrislitality-svg/all-under-heaven-release/releases)，在 **Assets** 下找到 `AUH_1.0.5E_launcher_patch.zip`。右键选“全部解压缩”，放在任意方便保留的文件夹里。
+> 3. **在解压后的文件夹里双击一次 `开始游戏.bat`。** 它会从 `<Steam 库>\steamapps\workshop\content\325610\3854234806\` 找到订阅的模组包，用 SHA-256 逐一核对文件，装好游戏目录里的 `winmm.dll`，启用模组并启动游戏。**以后用桌面快捷方式开游戏。**
 
-罗马、萨珊、匈人与晋、魏、燕、柔然、高句丽出现在同一张战役地图上：**《天下大同》（All Under Heaven）** 将原版《全面战争：阿提拉》地图从中亚向东扩展至西域、漠北、中原、辽东、朝鲜半岛与日本，并向南延伸至印度与斯里兰卡。战役事件与各国 AI 的历史兴衰演化延续到公元 450 年。
+[安装、排错与卸载](INSTALL_zh.md) · [常见问题（英文）](FAQ_en.md) · [项目官网](https://www.huyicun.cloud/theword/)
 
-- **完全免费**，没有任何收费内容。
-- **macOS（Apple 芯片）公开测试版**：目前支持 Steam 的 Feral 移植版（Apple 芯片 M1 及以上）；Windows 版在准备中。
-- **全中文文本与配音**：模组新增文本与旁白当前为中文（欢迎英文等其他语言翻译贡献）。
-- **开源地图流水线与工程工具链**：战役地图编译器、地形流水线、`twkit` CLI 与 11 章工程手册已在 [`total-war-attila-map-mod-toolkit`](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit) 公开。
+**开玩前**请确认你用的是 Windows 上的 Steam 正版《全面战争：阿提拉》。32 位指游戏本身，64 位 Windows 也可以运行。Mac 仅用于开发。首次运行请先停用其他模组。如果已经装了 Mat 的 `xinput1_3.dll`，或游戏目录里已有 `winmm.dll`，请先[检查冲突](INSTALL_zh.md#安装前)。
 
-> 本模组是非商业的同人作品，与 The Creative Assembly、SEGA、Feral Interactive 无关联，需要一份正版《Total War: ATTILA》才能运行。
+## 1.0.5E 可以试什么
 
-## 快速下载与安装
+建议新开战役，留好旧存档。旧档能否正常使用这些改动还没确认。
 
-1. **下载安装包**：前往 [GitHub Releases](https://github.com/chrislitality-svg/all-under-heaven-release/releases/latest) 下载最新版本（`AllUnderHeaven-0.1.0.zip`，压缩包约 `1.54 GiB`，解压后约 `2.3 GB`）。
-2. *（可选）* 校验安装包完整性：
-   ```bash
-   shasum -a 256 -c AllUnderHeaven-0.1.0.zip.sha256
-   # 预期输出校验值：e4b17dd4e673115144de22af6f6eeb1e4d66db9e6934c843306c35985fb0f74c
-   ```
-3. **订阅创意工坊中文补丁**（安装前请先订阅并等待 Steam 下载完成，否则游戏中中文显示为方框）：
-   - [`patch_cn`（1694572373）](https://steamcommunity.com/sharedfiles/filedetails/?id=1694572373) —— 中文翻译
-   - [`mods_cn_jlfont`（1463330229）](https://steamcommunity.com/sharedfiles/filedetails/?id=1463330229) —— 中文字体
-4. **解压并安装**：将压缩包解压到单独文件夹后双击 **`install.command`**（模组会安装到独立目录 `~/Library/Application Support/AllUnderHeaven`，不改动 Steam 游戏目录与原版存档）。
-5. **启动与设置**：每次请通过桌面的 **`启动天下大同 All Under Heaven`**（或包内 `launch.command`）启动游戏，不要直接从 Steam 启动；进游戏后在图像选项里将 **「头像质量」** 设为 **2D**。
+- **带柔然逐水草而居。** 开局没有城，手里有三支军队。选首领军扎营就能招兵。测试版记得勤存档。
+- **留意北方军报。** 单人战役选其他势力时，从第 29 回合起留意“漠北风起”。电脑控制的柔然会陆续对周边势力宣战。
+- **自己决定何时出战。** 参合陂等历史会战中，双方援军各自在自家城池附近集结。你可以出击、留守或撤退。
+- **给城市开新地块。** 新局里可以试试给成都开第 4 格、建康开第 5 格，两处各花 5 点发展点。
+- **招兵前看看军费。** 东方陆军的招募费和维持费分成七档，具装骑兵单列一档。
 
-完整文档：[安装指南 INSTALL_zh.md](INSTALL_zh.md) · [常见问题 FAQ_zh.md](FAQ_zh.md) · [发布说明 RELEASE_NOTES_zh.md](RELEASE_NOTES_zh.md)
+为让长局更稳定，新增的匈人西征、东征剧情线**暂缓推出**。本版仍可按原版玩法体验匈人。
 
-## 特色
+## 为什么还要装补丁
 
-以下均为 `0.1.0` 测试版已实现并经验证的内容。
+地图加宽后，原版引擎规划行军路线、匹配战场地形时会超出上限。创意工坊可以分发模组内容，无法提供所需的 `.dll` 和 `.bat` 文件，所以启动补丁要单独下载。
 
-### 世界
+启动脚本会安装文件。`winmm.dll` 只在游戏运行时修改内存，不改写游戏程序，不碰 DRM（版权保护），也不拦截网络、键盘或鼠标输入。可以[查看源码并自行编译](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit/tree/main/tools/winmm_proxy)。
 
-- **地图东扩至日本、南延至天竺**：战役地图宽度约为原版两倍（`2040` 列，原版 `1016` 列），从不列颠到日本连成一张图，东亚按真实比例绘制，南部延伸至印度与斯里兰卡。
-- **500 余个地区**：突破引擎 `255` 地区的上限（最高用到 `511` 上限）；东部海域拆分为 `10` 片可通航海区，舰队可以从长江口一路航行到日本。
-- **地理即战略**：黄河、长江等 `24` 条河流贯穿地图，沿途设 `172` 处渡口；山脊不可通行，只留数十处关隘与栈道（潼关、函谷、剑门、虎牢、居庸……）；太行、秦岭、大巴、武夷、南岭、长白、燕山等山脉以约 `1,300` 块山峰贴花呈现。
-- **水系与城址**：长江、黄河、淮河恢复为细河道，拉远镜头时也清晰可见；洞庭、彭蠡、太湖、射阳湖按 395 年湖岸呈现；东亚城址按真实经纬度校正。
-- **新玩法「形胜」**：关中、巴蜀、汉中、河西等 `15` 个地理单元各有加成，占全一个单元的全部地区并守住即可获得（开局已占全的单元需先守住 `10` 回合，此后占全的守住 `3` 回合）；`13` 座关隘所在地区守备更强。
-- **分区地貌**：`16` 类地表区分华北黄土、江南水田、四川盆地、岭南雨林、辽东针叶林、日本山林等；约 `15 万`丛树木按生物群落分布。
-- **密度对标原版欧洲**：`79` 个东亚省份，每区约 `1,300` 格、城市间距中位数约 `25` 格，最拥挤的 `21` 处地区已合并，俯瞰不再拥挤。
-- **战场对应**：陆战战场按大地图所在区域落点，修复了东部攻城战错落到地中海战场并崩溃的问题。
-- **战略地图、小地图与视角**：按 Tab 呼出的战略地图为真实比例；右下角小地图可放大约 `3` 倍并跟随镜头；战役镜头可拉得更远、推得更近，海面色调调深。
+1.0.5E 的 **`winmm.dll`** 可重复编译得到以下 SHA-256 值。[核对时请选择 DLL 文件](INSTALL_zh.md#核对补丁)，压缩包的值会不同。
 
-### 势力
+```text
+feb545a3914f12dcb8d2519764db64edffa0481d3cfcbf1c4f840be60817a09b
+```
 
-- **30 余个新增势力（24 个新增可选势力）**：`8` 个中亚王国、东亚诸家（分属汉制、胡汉、草原、东北亚、西域 `5` 个新亚文化）以及天竺 `3` 家可选势力（笈多、伐迦陀迦、帕拉瓦）；选势力界面新增 **「中原」「四夷」** 分组页。
-- **专属兵种**：为新势力制作 `180+` 个兵种，配套 `599` 条招募路线与 `64` 处驻军配置。
-- **专属玩法机制**（均已接入并通过自动测试局验证）：晋的北府、魏的战利、燕与魏的参合陂、柔然的军法与游牧开局（无定居地、三支部落、营地建筑）、秦的护军改郡、凉的客军与商路断绝、陇右秦的屈伸、高句丽的王旗与山城、龟兹的商道、乌孙的两庭、燕的宗王分镇、吐谷浑的高原与市信、仇池的两属与天险。
-- **新增可玩势力「北府」**：395 年以京口为根基（王恭为首领、刘牢之为大将），刘裕此后经事件登场。
-- **后起势力**：北凉、南燕、西凉、西蜀、夏、北燕与孙恩起事按史实年份登场。
-- **20 座奇观**：`13` 座开局古迹可低成本修缮，白马寺以待修复状态登场，`6` 座（平城宫、麦积山、逍遥园、广开土王碑、炳灵寺、大和王陵）按史实年份解锁营造。
+## 遇到问题怎么办
 
-### 内容
+| 现象 | 先这样做 |
+| --- | --- |
+| 载入战役时闪退 | 补丁可能缺失或没生效。确认 `Attila.exe` 旁有 `winmm.dll`，再看 `%LOCALAPPDATA%\xiyu\patch.log` 里本次启动的记录。 |
+| 中文全是方框 | 先停用其他字体模组，等 Steam 下载完成，再运行 `开始游戏.bat` 核对字体文件。 |
+| 打完自定义战斗要开战役或读档 | 直接从主菜单进战役可能闪退。先彻底退出游戏，再用桌面快捷方式重开。 |
+| 卡住或闪退 | 重开前双击 `收集日志.bat`，桌面会生成日志压缩包。[怎么反馈](INSTALL_zh.md#收集日志) |
 
-- **一千余个纪年事件**（六轮审校、数据校验零错误），覆盖 395–450 年，含各家立国、君主之死、存亡之战等关键节点；任务链与胜利条件按势力重写。
-- **AI 按史实行动**：按年份宣战、转地、灭国（至 439 年），扩军目标延续到 450 年；秦、凉等家的开局财政经过回归调平。
-- **全中文文本**：约 `3.5 万`条文本经全量扫描修复（无缺字、无时代错位用词）；原版大战役更名 **「天下大同」**；君主称号、党派名与专属政令按文化区分。
-- **中文配音与旁白 200 余条**：开场旁白、开局指引、关键事件旁白，含生僻字与多音字的读音校正。
-- **战斗应答语音**：按玩家势力决定——中原势力说中文，东夷势力（高句丽、百济、新罗、伽耶）说韩语，印度势力说梵文（以印地语语音呈现），其余势力沿用原版声音。
-- **音乐**：东方势力首批 `3` 首 CC 授权配乐——东亚大地图古琴《醉渔唱晚》、东亚战斗曲、胜利短曲；逐首署名见 [CREDITS.md](CREDITS.md)。
-- **美术**：数百张图像（事件插图、建筑图标、兵种卡片、加载画面插图），主要势力的兵种卡片为敦煌北朝壁画风格；界面换皮第一轮已接入（暖色漆、绢、金配色）。
+## 怎么恢复原版
 
-## 下载、社区与开源工具链
+退出游戏和启动器，先运行 `卸载还原.bat`，再到工坊退订。删除游戏目录中本模组的 `winmm.dll` 后，下次启动就会恢复原版引擎。开原版战役前，还要[清理已安装的模组包](INSTALL_zh.md#卸载还原)。
 
-| 渠道 | 内容 | 链接 |
-|---|---|---|
-| **GitHub Release** | 模组安装包下载（`v0.1.0` Mac 测试版） | <https://github.com/chrislitality-svg/all-under-heaven-release/releases> |
-| **开源工具链** | 战役地图流水线、`twkit` CLI、11 章工程手册与模板 | <https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit> |
-| **网站与开发日志** | 开发进展、公告与路线图 | <https://www.huyicun.cloud/theword/> |
-| **百度贴吧** | 中文玩家讨论与反馈帖 | <https://tieba.baidu.com/p/11151924358> |
+## 致谢
 
-如 GitHub 下载较慢，今后可能增加国内镜像；是否提供及地址以网站公告为准。
+感谢**今夜的熊猫**同意我们使用模型，并帮忙查找原作者。感谢**蒹葭汉化**提供中文字形。字体致谢包括蒹葭字体、霞鹜文楷、思源宋体。也感谢早期版本使用的 `patch_cn` 和 `mods_cn_jlfont` 的作者。
 
-## 系统要求
+完整名单、作品来源和许可见 [CREDITS.md](CREDITS.md)。本模组免费、非商用，由玩家独立制作，与 Creative Assembly、SEGA 和 Feral Interactive 无关联。
 
-| 项目 | 要求 |
-|---|---|
-| **游戏** | Steam 版《Total War: ATTILA》（Feral macOS 移植），适配版本 `1.6.1`（内部版本 `480285.103778`） |
-| **系统** | 仅支持 Apple 芯片（`M1` 及以上）的 macOS（地图补丁面向游戏 `arm64` 构建，不支持 Intel Mac） |
-| **分辨率** | `1280×720` 或更高 |
-| **磁盘空间** | 安装包约 `1.54 GiB`（解压后约 `2.3 GB`）；安装与本地生成影片副本需预留约 **`5 GB` 可用空间** |
-| **汉化前置** | 需在 Steam 创意工坊订阅两个第三方汉化模组：[`patch_cn`（1694572373）](https://steamcommunity.com/sharedfiles/filedetails/?id=1694572373) 与 [`mods_cn_jlfont`（1463330229）](https://steamcommunity.com/sharedfiles/filedetails/?id=1463330229) |
+<details>
+<summary>音乐署名与许可</summary>
 
-> 游戏本体后续如有大版本更新，模组需等待对应适配版本发布后再启用。
+以下是项目曲目署名。Shane Ivers 的《Imperial China Cinematic》用作胜利短曲，已剪辑，截取第 157 至 185 秒，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可使用。
 
-## 已知问题
+```text
+"Silk Road" by Geoff Harvey - Purple Planet Music (purple-planet.com), licensed under CC BY 4.0
+Desert City Kevin MacLeod (incompetech.com) / Licensed under Creative Commons: By Attribution 4.0 / https://creativecommons.org/licenses/by/4.0/
+Ibn Al-Noor Kevin MacLeod (incompetech.com) / Licensed under Creative Commons: By Attribution 4.0 / https://creativecommons.org/licenses/by/4.0/
+Tabuk Kevin MacLeod (incompetech.com) / Licensed under Creative Commons: By Attribution 4.0 / https://creativecommons.org/licenses/by/4.0/
+"duduk-improvisation2" by SERGO.TEL, CC BY 3.0, via Wikimedia Commons (originally Jamendo)
+Liu Shui (guqin) performed by Charlie Huang, via Wikimedia Commons, CC BY 2.5 https://creativecommons.org/licenses/by/2.5/
+Pingsha Luoyan (guqin) performed by Charlie Huang, via Wikimedia Commons, CC BY 2.5 https://creativecommons.org/licenses/by/2.5/
+Shenren Chang (guqin) performed by Charlie Huang, via Wikimedia Commons, CC BY-SA 2.5 https://creativecommons.org/licenses/by-sa/2.5/
+Zuiyu Changwan (guqin) performed by Charlie Huang, via Wikimedia Commons, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+Yangguan Sandie (guqin) performed by Charlie Huang, via Wikimedia Commons, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+"국악연주곡_구아리랑" by 한국저작권위원회 (Korea Copyright Commission), 공유마당 gongu.copyright.or.kr, CC BY 4.0
+Ishikari Lore Kevin MacLeod (incompetech.com) / Licensed under Creative Commons: By Attribution 4.0 / https://creativecommons.org/licenses/by/4.0/
+Mountain Emperor Kevin MacLeod (incompetech.com) / Licensed under Creative Commons: By Attribution 4.0 / https://creativecommons.org/licenses/by/4.0/
+Asian Drums Kevin MacLeod (incompetech.com) / Licensed under Creative Commons: By Attribution 4.0 / https://creativecommons.org/licenses/by/4.0/
+Five Armies Kevin MacLeod (incompetech.com) / Licensed under Creative Commons: By Attribution 4.0 / https://creativecommons.org/licenses/by/4.0/
+Curse of the Scarab Kevin MacLeod (incompetech.com) / Licensed under Creative Commons: By Attribution 4.0 / https://creativecommons.org/licenses/by/4.0/
+'Legionnaire (Original)' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+Music: Imperial China Cinematic by Shane Ivers - https://www.silvermansound.com
+Death of Kings Kevin MacLeod (incompetech.com) / Licensed under Creative Commons: By Attribution 4.0 / https://creativecommons.org/licenses/by/4.0/
+Lost Time Kevin MacLeod (incompetech.com) / Licensed under Creative Commons: By Attribution 4.0 / https://creativecommons.org/licenses/by/4.0/
+Music: All The Tea In China by Shane Ivers - https://www.silvermansound.com
+'Path Through The Mountains' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+```
 
-**0.1.0 已修复：**
-- 旧版「游戏运行约 15–20 分钟后自己退出（或缩画面、吞点击）」已在 `0.1.0` 修复，存档通用。
-
-**当前已知限制与注意事项：**
-- **目前仅支持 Apple 芯片 Mac**：暂不支持 Intel Mac 或 Windows。
-- **必须通过 `启动天下大同 All Under Heaven` 启动**（即 `launch.command`），直接从 Steam 启动不会加载模组。
-- **Mos 等鼠标工具冲突**：使用 Mos（macOS 滚轮平滑工具）等改写滚轮/点击事件的软件时，可能出现十几秒无响应或按钮点不动；游玩时请退出此类工具或将其加入忽略列表。
-- **需先订阅创意工坊中文补丁**：未订阅 `patch_cn`（`1694572373`）与 `mods_cn_jlfont`（`1463330229`）时中文会显示成方框。
-- **将领头像设置**：请在图像设置里把 **「头像质量」** 设为 **2D**，否则将领显示原版三维头模。
-- **加载与回合耗时**：首次进主菜单需要数分钟，战役后期 AI 回合可能需要 1–2 分钟，性能优化仍在继续。
-- **请勤存档**：长局已通过 12 家势力各 40 回合的自动测试，但偶发崩溃尚未完全排除；模组大版本更新后旧存档可能不兼容。
-- **语音与海战**：战斗应答语音刚接入、仍在持续校对；东亚海战目前共用一张海战战场。
-- **模组互斥**：请勿与其他修改战役地图或大型综合模组同时使用（详见 [安装指南](INSTALL_zh.md)）。
-
-## 开发仍在继续
-
-以下内容正在开发或排队中，不设时间表：印度诸家深化事件与南部内容打磨、其余配乐接入、更多东亚风格三维装备模型、事件插图补全、Windows 移植、Steam 创意工坊介绍页。可在 [开发日志](https://www.huyicun.cloud/theword/) 跟踪进度。
-
-## 遇到问题怎么反馈
-
-双击模组文件夹（或安装包根目录）里的 `collect-logs.command`，它会在桌面生成 `天下大同-日志-<时间>.zip`（内含模组日志、游戏日志、崩溃报告和系统信息；**不含存档、不自动上传、不修改游戏文件**）。
-
-1. 顺手填写 zip 里的 `05-feedback.txt`（几分钟后出问题、具体现象、是否安装其他汉化或模组）。
-2. 将该 zip 附件发到 [GitHub Issues](https://github.com/chrislitality-svg/all-under-heaven-release/issues/new/choose) 或 [贴吧帖](https://tieba.baidu.com/p/11151924358)。
-3. 如遇「游戏自己退出 / 画面缩小 / 点不动」，zip 中的 `01-mod/dylib-check.txt` 是最关键的排查文件。
-
-## 许可证与致谢
-
-- **模组自制文字、美术与配音**：[CC BY-NC-SA 4.0](LICENSE_CONTENT.md)（<https://creativecommons.org/licenses/by-nc-sa/4.0/>）。
-- **模组脚本与构建工具**：[PolyForm 非商业许可 1.0.0](LICENSE_POLYFORM_NC.md)（源码公开、禁止商用；说明见 [`LICENSE.md`](LICENSE.md)）。
-- **开源地图流水线与 `twkit` 工具链**：已在 [`total-war-attila-map-mod-toolkit`](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit) 独立开源，不含任何 CA / Feral 原版文件。
-- **第三方音乐**：沿用各曲目自身许可证，逐首署名列在 [CREDITS.md](CREDITS.md)，必须原样保留。
-- 本模组完全免费，禁止任何形式的售卖、付费下载或捆绑收费；欢迎非商用前提下的自由分享与署名修改。
-
-感谢 The Creative Assembly 与 SEGA 的原作、Feral Interactive 的 macOS 移植、所有音乐作者与开放授权社区，以及每一位测试并反馈问题的玩家。
+</details>

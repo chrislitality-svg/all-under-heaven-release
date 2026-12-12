@@ -1,99 +1,67 @@
-# FAQ — All Under Heaven (天下大同)
+# All Under Heaven 1.0.5E FAQ
 
-Distributed with the release package and on the website. `<…>` marks placeholders; answers state verified facts only, and anything not yet settled is marked "to be confirmed by the developers".
+[How to play](README.md) · [Windows installation](INSTALL_en.md) · [简体中文安装与排错](INSTALL_zh.md) · [Collect logs](#how-do-i-collect-logs)
 
-## Requirements
+## Why can’t I open the Workshop page?
 
-**Q: Does this mod cost anything?**
-A: No. It is completely free, with no paid content of any kind.
+[天下大同｜世界地图扩展](https://steamcommunity.com/sharedfiles/filedetails/?id=3854234806) is still hidden. It will be available when the Workshop edition launches. If the page is private or [Releases](https://github.com/chrislitality-svg/all-under-heaven-release/releases) has no `AUH_1.0.5E_launcher_patch.zip` yet, wait for launch. An older download will not work with these instructions.
 
-**Q: Do I need the base game? Which version and machine?**
-A: Yes — the Steam version of *Total War: ATTILA* for macOS (the Feral port), adapted to version 1.6.1 (build 480285.103778); run the game at least once to the main menu before installing the mod. As for hardware, the mod runs on Apple-silicon Macs only (its map patch targets the game's arm64 build; Intel Macs cannot run it). A resolution of at least 1280×720 is recommended.
+## Which version do I need?
 
-**Q: Where do I download it?**
-A: Download the installer package from [GitHub Releases](https://github.com/chrislitality-svg/all-under-heaven-release/releases) (the open-source map pipeline and engineering toolkit are published at [`total-war-attila-map-mod-toolkit`](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit)). The website (<https://www.huyicun.cloud/theword/>) and the Tieba thread (<https://tieba.baidu.com/p/11151924358>) mirror the links. If GitHub is slow, a China-hosted mirror may be added later — the website will announce it.
+The mod is free for non-commercial use. You need your own Steam copy of *Total War: ATTILA* on Windows. The game runs as a 32-bit application, including on 64-bit Windows. Mac is used for development only. The mod adds Chinese text. A full English translation is unavailable.
 
-## Platform
+## Why are there two downloads?
 
-**Q: Does it work on Windows?**
-A: Not yet. A Windows build needs a separate port; it is planned, with no timetable.
+Steam handles the map and other mod content. The map is wider than the game engine supports. It needs a Windows patch for pathfinding and battle terrain. Workshop cannot distribute the `.dll` and `.bat` files, so they come in a separate launcher ZIP.
 
-**Q: Why Mac only?**
-A: The mod is developed and tested on Feral's macOS port, and its map-extension component is currently adapted to that build alone. A Windows version needs its own loading and adaptation work, so it sits later in the plan.
+| File in the extracted ZIP | What it does |
+| --- | --- |
+| `开始游戏.bat` (Start Game) | Checks the Workshop files, installs the patch, enables the mod and launches the game. Use the desktop shortcut after this first run. |
+| `收集日志.bat` (Collect Logs) | Creates a ZIP on the desktop for troubleshooting. |
+| `卸载还原.bat` (Uninstall and Restore) | Restores the base game. Run it before unsubscribing. |
 
-**Q: Is multiplayer supported?**
-A: To be confirmed by the developers. The mod is built for single-player campaigns; multiplayer has never been tested and is not guaranteed to work.
+## Does the patch rewrite the game?
 
-**Q: Is there an English translation of the mod's text?**
-A: The mod's new text is currently Chinese only (the base game's other language options are unaffected, but the mod's new content is untranslated). Translations are welcome — see "How do I contribute" below.
+The launcher installs files in the game folder. The DLL checks the engine version and changes the running game in memory only. If those checks fail, it skips the patch and writes a log. The DLL leaves DRM alone and has no network or input hooks. You can [inspect the source](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit/tree/main/tools/winmm_proxy) and [verify the 1.0.5E DLL](INSTALL_en.md#verify-the-dll).
 
-## Installing & running
+## Why can’t the launcher find my packs?
 
-**Q: How do I install and uninstall?**
-A: See the install guide shipped with the package ([INSTALL_en.md](INSTALL_en.md)). In short: subscribe to both Chinese Workshop patches → unzip the package → double-click `install.command` to install → always start the game via `启动天下大同 All Under Heaven` on your Desktop (or `launch.command`); to uninstall, run `uninstall.command` — the base game and your saves are untouched.
+1. Open **Downloads** in Steam. Wait for the Workshop download to finish.
+2. Check the library that contains the download for `<Steam library>\steamapps\workshop\content\325610\3854234806\`. If you use several drives, check each Steam library.
+3. Leave the packs in place. Run `开始游戏.bat` from the extracted launcher folder. If the file check fails again, confirm both versions match and save the exact message.
 
-**Q: macOS says it "cannot open the script because the developer cannot be verified". What now?**
-A: Right-click the script → "Open" → "Open" again; or go to System Settings → Privacy & Security and click "Open Anyway" on the matching notice.
+## Why does the game close when I start a campaign?
 
-**Q: Why must I launch through the included script instead of Steam?**
-A: The mod includes a map-extension component that the launch script loads; launching from Steam does not load the mod, and you get the vanilla game.
+A missing or inactive map patch can cause a crash during loading. [Collect the logs](#how-do-i-collect-logs) before restarting.
 
-**Q: Does it touch my game files or saves?**
-A: It never modifies base-game files, and neither the installer nor the uninstaller writes into the game installation folder. Uninstalling removes only mod files — saves are untouched. However, after a mod update, old mod saves may no longer load, so save often.
+1. In Steam, right-click ATTILA and choose **Manage → Browse local files**. Look for `winmm.dll` next to `Attila.exe`.
+2. Press **Win + R**, paste `%LOCALAPPDATA%\xiyu\patch.log` and press **Enter**. Check the entry for the session that crashed.
+3. Use the matching row below.
 
-**Q: Can I use it with other mods?**
-A: Not recommended. The mod ships a map-extension component and replaces large parts of the campaign data, so it is incompatible with other campaign-map or large overhaul mods (e.g. 1212 AD, a different era). Vanilla-only saves are unaffected either way.
+| Latest run | Next step |
+| --- | --- |
+| No new log or no DLL | Check for conflicting DLLs, then run `开始游戏.bat` from the extracted folder again. |
+| `nothing written` or `do not match` | The patch refused to apply. Check the game version, [verify the DLL](INSTALL_en.md#verify-the-dll) and check for other DLL mods. |
+| `all sites matched, patched` | The patch loaded. Quit completely, disable other mods and try a fresh campaign. If it still crashes, include the log in your report. |
 
-**Q: Chinese text shows as boxes — what should I do?**
-A: You need to subscribe to the Chinese localisation mods on the Steam Workshop first ([`patch_cn` 1694572373](https://steamcommunity.com/sharedfiles/filedetails/?id=1694572373) and [`mods_cn_jlfont` 1463330229](https://steamcommunity.com/sharedfiles/filedetails/?id=1463330229)); the installer picks them up automatically. Both are third-party localisation mods for *Total War: ATTILA* (patch_cn provides the Chinese translation and mods_cn_jlfont the Chinese font); neither is part of this mod. Subscribe to both, let Steam finish downloading them, then run this mod's installer — with both installed, Chinese displays normally.
+## I use Mat’s mod or already have a DLL. Can I keep it?
 
-## In game
+Mat’s `xinput1_3.dll` or an existing `winmm.dll` may conflict. Identify which mod installed it and follow that mod’s removal instructions. Avoid overwriting an unknown DLL. Leave Windows system files alone.
 
-**Q: The game quits on its own after playing for a while — what should I do?**
-A: Fixed in 0.1.0 (older versions quit after about 15–20 minutes: a startup check that reacts to changed code bytes was being triggered, and the reaction followed). Update to this version; saves are compatible.
+## Why do Chinese characters look like squares?
 
-**Q: Buttons occasionally can't be clicked?**
-A: That was the same cause and is fixed in 0.1.0. If you still see it, check for tools like Mos that rewrite wheel or click events (next answer).
+The game may be missing the right font or loading another mod’s font first. Disable other font and translation mods, let Steam finish downloading, then rerun `开始游戏.bat` to check the files. If only a few characters are missing, take a screenshot of the whole panel.
 
-**Q: The first load and loading saves are slow — is that normal?**
-A: Yes — the first load takes several minutes, a known situation. Late-game AI turns can take one to two minutes; this is still being optimised.
+## Can I continue a save or switch from a custom battle?
 
-**Q: Generals show the vanilla faces?**
-A: Set Settings → Graphics → "Portrait quality" to 2D to see the mod's 2D portraits.
+Keep your old saves and start a fresh 1.0.5E campaign. Compatibility with earlier versions is unconfirmed. After a custom battle, exit ATTILA completely and restart with the desktop shortcut before starting or loading a campaign. Going straight back through the main menu can cause a crash.
 
-**Q: The mouse sometimes stops responding for a dozen seconds?**
-A: This is usually a conflict between third-party mouse utilities and the system's input hooks (the same has been seen during development testing). Quit such utilities while playing, or add the game to their exception list.
+## How do I collect logs?
 
-**Q: The mod stopped working after a game update?**
-A: The mod carries a version check that disables its extension component after a game update to avoid damage; wait for an adapted mod update before re-enabling.
+If the game freezes, leave it open. If it crashes, leave it closed. Double-click **`收集日志.bat` (Collect Logs)** in the extracted folder before the next launch.
 
-**Q: What is "Xingsheng" (形胜)?**
-A: A new mechanic: the campaign map is grouped into 15 geographic units (Guanzhong, Ba-Shu, Hanzhong, the Hexi Corridor and more). Occupy every region of a unit and hold it to gain that unit's bonus — a unit you already hold in full at the start must first be defended for 10 turns, while units completed later need 3 turns of full possession; the regions containing the 13 passes have stronger defences.
+Find the new ZIP on your desktop. Review the contents and share it privately with the testing team. Add a screenshot, your version, faction, turn, local time and the last action you took. If the collector fails, keep `%LOCALAPPDATA%\xiyu\patch.log` if it exists and a screenshot of the error.
 
-**Q: Why do my units speak Chinese or Korean in battle?**
-A: Unit voice responses in battle follow the faction you play: Central Plains factions answer in Chinese, Dongyi factions (Goguryeo, Baekje, Silla, Gaya) in Korean, Indian factions in Sanskrit (voiced with the Hindi voice set), and all other factions keep the vanilla voices. The feature is newly added and not yet fully audited — if something sounds wrong, please report it.
+## How do I get the original game back?
 
-## Feedback & contributing
-
-**Q: How do I report problems (historical errors, crashes, bugs)?**
-A: Open an issue at https://github.com/chrislitality-svg/all-under-heaven-release/issues or post in the Tieba thread (<https://tieba.baidu.com/p/11151924358>). For historical matters, citing sources helps — the mod follows a strict "nothing that did not exist in 395 AD" discipline and every report is checked; for crashes and bugs, include the log from ~/Library/Application Support/AllUnderHeaven/xiyu_script.log and steps to reproduce. Rare crashes are not fully ruled out yet — save often.
-
-**Q: How do I contribute translations or anything else?**
-A: The campaign-map pipeline, `twkit` CLI, and mod engineering handbook are already published at [`total-war-attila-map-mod-toolkit`](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit) (mod-specific scripts follow PolyForm Noncommercial License 1.0.0, the project's own content is CC BY-NC-SA 4.0, and music keeps its own licences). Translations (e.g. an English version of the text), documentation, testing feedback, and toolkit PRs are all welcome: claim translation items in an [issue](https://github.com/chrislitality-svg/all-under-heaven-release/issues) here, or open a pull request on the toolkit repository.
-
-**Q: What licence is the music under?**
-A: This beta ships the first 3 new tracks (East Asian campaign map, East Asian battle, victory), all third-party pieces under CC attribution licences; the other chosen tracks arrive in later versions. Per-track credits and licences are in the shipped CREDITS.md and must be kept as-is.
-
-**Q: Will this be on the Steam Workshop?**
-A: Possibly as an introduction page for showcase and news. Workshop subscription cannot install this mod's map-extension component, so the macOS version still needs the installer package from GitHub Release and the install script. Whether and when a page goes live will be announced on the website.
-
-This mod is completely free. Selling it in any form, paid downloads and paid bundles are forbidden; you may share and modify it freely (with attribution, non-commercial use only).
-
-## Reporting a problem
-
-Double-click `collect-logs.command` in the mod folder (the installer bundle has the same file).
-It writes `天下大同-日志-<time>.zip` to your Desktop; attach that zip to the forum thread or GitHub issue.
-
-- It contains mod logs, game logs, crash reports and system info — **no saves, nothing uploaded, and it does not modify the game**.
-- Please also fill in `05-feedback.txt` inside the zip: how many minutes in, what happened, other mods/localisations installed.
-- For "the game quits by itself / the view shrinks / clicks stop working", `01-mod/dylib-check.txt` is the key file.
+Exit the game and launcher. Run `卸载还原.bat` (Uninstall and Restore), then unsubscribe. Deleting the mod’s `winmm.dll` restores the original engine at the next launch, but installed packs can remain. Follow the [full removal steps](INSTALL_en.md#uninstall) before starting a vanilla campaign.

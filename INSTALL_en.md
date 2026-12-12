@@ -1,62 +1,66 @@
-# Install guide (English)
+# Install All Under Heaven 1.0.5E on Windows
 
-All Under Heaven (天下大同) currently supports the Steam version of *Total War: ATTILA* (Feral port) on macOS.
+[Player guide](README.md) · [简体中文](INSTALL_zh.md) · [FAQ](FAQ_en.md) · [Uninstall](#uninstall)
 
-## 1. Prerequisites
+**The Steam Workshop item is hidden until launch.** You need both the Workshop download and the matching launcher ZIP. If either is missing, wait for the Workshop edition to launch.
 
-1. A macOS computer (Apple silicon only: the map patch targets the game's `arm64` build, so Intel Macs cannot run the mod).
-2. *Total War: ATTILA* (macOS version) installed on Steam, run at least once to the main menu (so the user directories exist). Adapted game version: `1.6.1` (build `480285.103778`).
-3. **Subscribe to the Chinese localisation mods on Steam Workshop**: [`patch_cn` (1694572373)](https://steamcommunity.com/sharedfiles/filedetails/?id=1694572373) and [`mods_cn_jlfont` (1463330229)](https://steamcommunity.com/sharedfiles/filedetails/?id=1463330229), and let Steam finish downloading them.
-4. Download the mod release package (`AllUnderHeaven-0.1.0.zip`, `1.54 GiB`) from [GitHub Releases](https://github.com/chrislitality-svg/all-under-heaven-release/releases). The website (<https://www.huyicun.cloud/theword/>) and the Tieba thread (<https://tieba.baidu.com/p/11151924358>) mirror the links. Optionally verify integrity with `shasum -a 256 -c AllUnderHeaven-0.1.0.zip.sha256`.
+## Before you install
 
-## 2. Install
+- Use the **32-bit Steam version of Total War: ATTILA on Windows**. A 64-bit Windows PC can run the 32-bit game. Mac is for development only.
+- Start the base game once through Steam. When the main menu opens, quit the game and its launcher. Leave Steam running.
+- Keep your saves. If you have an older All Under Heaven installation, restore the base game with that version’s uninstaller first. Disable other mods for the first run.
+- In Steam, right-click **Total War: ATTILA → Manage → Browse local files**. The folder containing `Attila.exe` is the game folder. Check for Mat’s `xinput1_3.dll` and any existing `winmm.dll`. They may conflict with the patch. Use the other mod’s removal instructions first. Never overwrite an unidentified DLL or delete files from Windows system folders.
 
-1. Unzip the package into its own folder (e.g. a new folder in Downloads). Do **not** place mod files inside the game installation folder.
-2. Double-click **`install.command`** in the package. The script installs the mod files into `~/Library/Application Support/AllUnderHeaven` and copies both Workshop Chinese patches automatically; it never modifies any base-game file.
-   - If macOS says the developer cannot be verified: **right-click** the script → "Open" → "Open" again; or go to System Settings → Privacy & Security and click "Open Anyway" on the matching notice.
-3. After installation, always start the game with **`启动天下大同 All Under Heaven`** on your Desktop (or `launch.command` in the package). Do not launch directly from Steam — a direct launch does not load the mod's map-extension component.
+## 1. Subscribe on Steam
 
-## 3. First-run settings (in game)
+Open [天下大同｜世界地图扩展](https://steamcommunity.com/sharedfiles/filedetails/?id=3854234806) and click **Subscribe**. Wait until the ATTILA download finishes in **Steam → Downloads**.
 
-1. Main menu → Options → Graphics: set **Portrait quality** to **2D** (otherwise generals and agents show the vanilla 3D head models).
-2. Make sure the resolution is at least 1280×720.
-3. Pick a campaign: the Grand Campaign slot now reads **"天下大同"**.
-4. The faction-select screen should offer **"Central Plains" (中原)** and **"Four Frontiers" (四夷)** tabs — seeing them means the install worked.
+The launcher looks for the packs here, under the Steam library that holds the download.
 
-## 4. Uninstall
+```text
+<Steam library>\steamapps\workshop\content\325610\3854234806\
+```
 
-1. Double-click **`uninstall.command`** in the package (or delete the mod files per the notes in the package).
-2. Uninstalling removes only mod files — not the base game, not your saves. The vanilla campaign works as before.
+For example, if the library is `D:\SteamLibrary`, open `D:\SteamLibrary\steamapps\workshop\content\325610\3854234806\`. Leave the files there so Steam can update them.
 
-## 5. Updating
+## 2. Extract the launcher
 
-1. Download the new release package from GitHub Release and run the installer again (it overwrites old files).
-2. Old saves may not carry over across mod updates — keep backups of important campaigns.
+Open [Releases](https://github.com/chrislitality-svg/all-under-heaven-release/releases). Find **1.0.5E**, expand **Assets** and download **`AUH_1.0.5E_launcher_patch.zip`**. Skip the automatic **Source code** archives.
 
-## 6. Troubleshooting
+Right-click the ZIP and choose **Extract All**. Any folder works. Keep it in place for the shortcut, log collector and uninstaller. Open the extracted folder and find `开始游戏.bat`. If you only see `开始游戏`, turn on **File name extensions** under **View** in File Explorer.
 
-| Symptom | Fix |
-|---|---|
-| Launched from Steam, nothing changed | Launch via `启动天下大同 All Under Heaven` on your Desktop (or `launch.command`); use the launch script for the first run after installing too |
-| macOS blocks the installer/launch script ("cannot be verified") | Right-click the script → "Open" → "Open" again, or System Settings → Privacy & Security → "Open Anyway" (see section 2) |
-| Mod stopped working after a game update | Major base-game updates require waiting for an adapted mod release |
-| Save compatibility | Old saves may break across mod updates — back them up first; uninstalling the mod never touches saves; vanilla-campaign saves are never affected |
-| Conflicts with other mods | The mod ships a map-extension component and replaces large parts of the campaign data — do not use it together with other campaign-map or large overhaul mods; vanilla-only saves are unaffected either way |
-| Game quits at launch or on entering a campaign | Check the log at ~/Library/Application Support/AllUnderHeaven/xiyu_script.log and report it at https://github.com/chrislitality-svg/all-under-heaven-release/issues or in the Tieba thread |
-| Generals show vanilla faces | Set "Portrait quality" to 2D in graphics options |
-| Mouse stops responding for a dozen seconds | Check third-party mouse utilities for system conflicts (quit them and try again) |
-| Occasional crash mid-campaign | Save often; rare crashes are not fully ruled out yet |
+### Verify the DLL
 
-## 7. Known issues while running
+To check the patch before running it, open PowerShell in the folder containing the extracted `winmm.dll` and run this command.
 
-1. The older issue where the game quit after about 15–20 minutes of play is fixed in 0.1.0; saves are compatible — after restarting, click "Continue" to keep playing.
-2. If buttons still stop responding, check for tools like Mos that rewrite wheel or click events; the cause inside the mod itself is fixed.
+```powershell
+(Get-FileHash -Algorithm SHA256 -LiteralPath .\winmm.dll).Hash
+```
 
-## Reporting a problem
+Compare all 64 characters with the [reproducible build](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit/tree/main/tools/winmm_proxy). Uppercase and lowercase are equivalent. This value applies only to **`winmm.dll`**.
 
-Double-click `collect-logs.command` in the mod folder (the installer bundle has the same file).
-It writes `天下大同-日志-<time>.zip` to your Desktop; attach that zip to the forum thread or GitHub issue.
+```text
+feb545a3914f12dcb8d2519764db64edffa0481d3cfcbf1c4f840be60817a09b
+```
 
-- It contains mod logs, game logs, crash reports and system info — **no saves, nothing uploaded, and it does not modify the game**.
-- Please also fill in `05-feedback.txt` inside the zip: how many minutes in, what happened, other mods/localisations installed.
-- For "the game quits by itself / the view shrinks / clicks stop working", `01-mod/dylib-check.txt` is the key file.
+If it differs, stop. Check the version and download the matching ZIP again from Releases.
+
+## 3. Run Start Game once
+
+Double-click **`开始游戏.bat` (Start Game)** in the extracted folder. The launcher finds the subscribed packs, checks their SHA-256 hashes, installs `winmm.dll` beside `Attila.exe`, enables the mod and starts ATTILA.
+
+- **First run** — Look for the desktop shortcut `天下大同·开始游戏`. Start a new campaign. Choose the Rouran to check that you start with three armies and no towns.
+- **Later runs** — Wait for any Workshop downloads to finish. Use the desktop shortcut.
+- **If the game closes while loading** — Check [the latest patch log](FAQ_en.md#why-does-the-game-close-when-i-start-a-campaign). If the launcher reports a failed file check, wait for Steam to finish, confirm both downloads are for the same version and try again. Keep the error message if it repeats.
+
+## If the game hangs or crashes
+
+Leave a frozen game open. After a crash, collect logs before restarting. Double-click `收集日志.bat` (Collect Logs) in the extracted folder. It puts a ZIP on the desktop. The patch also writes its own log at `%LOCALAPPDATA%\xiyu\patch.log`. [See how to read it and report a problem](FAQ_en.md#how-do-i-collect-logs).
+
+## Uninstall
+
+1. Close ATTILA and its launcher. Run **`卸载还原.bat` (Uninstall and Restore)** from the extracted folder. If you already unsubscribed, try **天下大同·卸载还原** in the Windows Start menu.
+2. Wait for the restore to finish. Check for warnings, then **unsubscribe** from [the Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3854234806).
+3. Start ATTILA from Steam. Check that the original menu appears and that you can start a new base-game campaign.
+
+**Manual fallback.** With the game closed, delete only this mod’s `winmm.dll` next to `Attila.exe` and unsubscribe. The next launch uses the original engine. Installed packs or settings may remain. If the mod is still active, use the matching 1.0.5E uninstaller to restore them before playing. Keep your backups and [collect logs](FAQ_en.md#how-do-i-collect-logs) if the restore reports errors.
