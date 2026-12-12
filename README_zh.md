@@ -10,6 +10,10 @@
 
 ![天下大同战役地图上的东亚](img/hero.jpg)
 
+
+> [!TIP]
+> **报错与建议入口：**[飞书反馈表](https://my.feishu.cn/share/base/form/shrcn8ZKxtxgI9bcnF27x7msNof)。请附上「收集日志.bat」生成的日志 zip 和截图；也可以在 GitHub 提 Issue。
+
 ## 三步开玩
 
 > [!IMPORTANT]

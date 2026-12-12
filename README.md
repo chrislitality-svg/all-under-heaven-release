@@ -10,6 +10,9 @@ All Under Heaven extends the *Total War: ATTILA* campaign map from Rome to Japan
 
 ![East Asia on the All Under Heaven campaign map](img/hero.jpg)
 
+> [!TIP]
+> **Bug reports & suggestions:** please use our [feedback form (Feishu)](https://my.feishu.cn/share/base/form/shrcn8ZKxtxgI9bcnF27x7msNof). Attach the log ZIP from `收集日志.bat` (Collect Logs) and a screenshot. You can also open a GitHub Issue.
+
 ## How to play (3 steps)
 
 > [!IMPORTANT]
