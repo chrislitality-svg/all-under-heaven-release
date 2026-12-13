@@ -4,7 +4,7 @@
 
 ## Why can’t I open the Workshop page?
 
-[天下大同｜世界地图扩展](https://steamcommunity.com/sharedfiles/filedetails/?id=3854234806) is still hidden. It will be available when the Workshop edition launches. If the page is private or [Releases](https://github.com/chrislitality-svg/all-under-heaven-release/releases) has no `AUH_1.0.5E_launcher_patch.zip` yet, wait for launch. An older download will not work with these instructions.
+[天下大同｜世界地图扩展](https://steamcommunity.com/sharedfiles/filedetails/?id=3854234806) is still hidden. It will be available when the Workshop edition launches. If the page is private or [Releases](https://github.com/chrislitality-svg/all-under-heaven-release/releases) has no `AUH_1.0.5E_launcher_patch_v3.zip` yet, wait for launch. An older download will not work with these instructions.
 
 ## Which version do I need?
 

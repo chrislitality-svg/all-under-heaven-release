@@ -25,7 +25,7 @@
 
 ## 第二步，解压启动补丁
 
-打开 [GitHub 发布页](https://github.com/chrislitality-svg/all-under-heaven-release/releases)，找到 **1.0.5E**，展开 **Assets**，下载 **`AUH_1.0.5E_launcher_patch.zip`**。跳过名为 **Source code** 的源码压缩包。
+打开 [GitHub 发布页](https://github.com/chrislitality-svg/all-under-heaven-release/releases)，找到 **1.0.5E**，展开 **Assets**，下载 **`AUH_1.0.5E_launcher_patch_v3.zip`**。跳过名为 **Source code** 的源码压缩包。
 
 右键点压缩包，选“全部解压缩”。可以解压到任意文件夹。请保留这个文件夹，方便以后用快捷方式启动、收集日志和卸载。打开解压后的文件夹，找到 `开始游戏.bat`。如果只看到“开始游戏”，在资源管理器的“查看”里打开“文件扩展名”。
 
@@ -40,7 +40,7 @@
 下面是用[公开源码](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit/tree/main/tools/winmm_proxy)编译得到的 **`winmm.dll`** 的 SHA-256 值。只核对这个文件，大小写不影响结果。
 
 ```text
-feb545a3914f12dcb8d2519764db64edffa0481d3cfcbf1c4f840be60817a09b
+249bc0d999cf35c2cce1b85406c9a34cddd586760906f55b0ffbd4c2bf70f64d
 ```
 
 如果有任何一位不同，请先别运行。确认版本后，从发布页重新下载同版补丁。

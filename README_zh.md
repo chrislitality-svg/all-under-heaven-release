@@ -20,7 +20,7 @@
 > **工坊条目目前仍隐藏。** 工坊版上线后才能订阅和下载启动补丁。新增内容以中文为主，尚无完整英文版。
 >
 > 1. **订阅模组。** 打开 Steam 创意工坊的[天下大同｜世界地图扩展](https://steamcommunity.com/sharedfiles/filedetails/?id=3854234806)，点“订阅”，等 Steam 下载完成。
-> 2. **下载启动补丁。** 打开 [GitHub 发布页](https://github.com/chrislitality-svg/all-under-heaven-release/releases)，在 **Assets** 下找到 `AUH_1.0.5E_launcher_patch.zip`。右键选“全部解压缩”，放在任意方便保留的文件夹里。
+> 2. **下载启动补丁。** 打开 [GitHub 发布页](https://github.com/chrislitality-svg/all-under-heaven-release/releases)，在 **Assets** 下找到 `AUH_1.0.5E_launcher_patch_v3.zip`。右键选“全部解压缩”，放在任意方便保留的文件夹里。
 > 3. **在解压后的文件夹里双击一次 `开始游戏.bat`。** 它会从 `<Steam 库>\steamapps\workshop\content\325610\3854234806\` 找到订阅的模组包，用 SHA-256 逐一核对文件，装好游戏目录里的 `winmm.dll`，启用模组并启动游戏。**以后用桌面快捷方式开游戏。**
 
 [安装、排错与卸载](INSTALL_zh.md) · [常见问题（英文）](FAQ_en.md) · [项目官网](https://www.huyicun.cloud/theword/)
@@ -48,7 +48,7 @@
 1.0.5E 的 **`winmm.dll`** 可重复编译得到以下 SHA-256 值。[核对时请选择 DLL 文件](INSTALL_zh.md#核对补丁)，压缩包的值会不同。
 
 ```text
-feb545a3914f12dcb8d2519764db64edffa0481d3cfcbf1c4f840be60817a09b
+249bc0d999cf35c2cce1b85406c9a34cddd586760906f55b0ffbd4c2bf70f64d
 ```
 
 ## 遇到问题怎么办

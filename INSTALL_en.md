@@ -25,7 +25,7 @@ For example, if the library is `D:\SteamLibrary`, open `D:\SteamLibrary\steamapp
 
 ## 2. Extract the launcher
 
-Open [Releases](https://github.com/chrislitality-svg/all-under-heaven-release/releases). Find **1.0.5E**, expand **Assets** and download **`AUH_1.0.5E_launcher_patch.zip`**. Skip the automatic **Source code** archives.
+Open [Releases](https://github.com/chrislitality-svg/all-under-heaven-release/releases). Find **1.0.5E**, expand **Assets** and download **`AUH_1.0.5E_launcher_patch_v3.zip`**. Skip the automatic **Source code** archives.
 
 Right-click the ZIP and choose **Extract All**. Any folder works. Keep it in place for the shortcut, log collector and uninstaller. Open the extracted folder and find `开始游戏.bat`. If you only see `开始游戏`, turn on **File name extensions** under **View** in File Explorer.
 
@@ -40,7 +40,7 @@ To check the patch before running it, open PowerShell in the folder containing t
 Compare all 64 characters with the [reproducible build](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit/tree/main/tools/winmm_proxy). Uppercase and lowercase are equivalent. This value applies only to **`winmm.dll`**.
 
 ```text
-feb545a3914f12dcb8d2519764db64edffa0481d3cfcbf1c4f840be60817a09b
+249bc0d999cf35c2cce1b85406c9a34cddd586760906f55b0ffbd4c2bf70f64d
 ```
 
 If it differs, stop. Check the version and download the matching ZIP again from Releases.

@@ -19,7 +19,7 @@ All Under Heaven extends the *Total War: ATTILA* campaign map from Rome to Japan
 > **The Workshop item is still hidden.** Both downloads will be available when the Workshop edition launches. The mod adds Chinese text. There is no full English translation yet.
 >
 > 1. **Subscribe** to [天下大同｜世界地图扩展 on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854234806). Wait for Steam to finish downloading the mod.
-> 2. **Get the launcher.** Open [GitHub Releases](https://github.com/chrislitality-svg/all-under-heaven-release/releases). Under **Assets**, download `AUH_1.0.5E_launcher_patch.zip`. Right-click it and choose **Extract All**. Pick any folder you can keep.
+> 2. **Get the launcher.** Open [GitHub Releases](https://github.com/chrislitality-svg/all-under-heaven-release/releases). Under **Assets**, download `AUH_1.0.5E_launcher_patch_v3.zip`. Right-click it and choose **Extract All**. Pick any folder you can keep.
 > 3. **Double-click `开始游戏.bat` (Start Game) once** in the extracted folder. It finds the packs in `<Steam library>\steamapps\workshop\content\325610\3854234806\`, checks their SHA-256 hashes, installs `winmm.dll` in the game folder, enables the mod and launches ATTILA. **Use the desktop shortcut next time.**
 
 [Installation and removal](INSTALL_en.md) · [FAQ and crash reports](FAQ_en.md) · [Project website](https://www.huyicun.cloud/theword/)
@@ -47,7 +47,7 @@ The launcher installs files. The DLL changes the running engine **in memory only
 [Verify the extracted DLL](INSTALL_en.md#verify-the-dll) against this reproducible SHA-256 for **`winmm.dll`** in 1.0.5E. The ZIP has a different hash.
 
 ```text
-feb545a3914f12dcb8d2519764db64edffa0481d3cfcbf1c4f840be60817a09b
+249bc0d999cf35c2cce1b85406c9a34cddd586760906f55b0ffbd4c2bf70f64d
 ```
 
 ## Quick fixes
