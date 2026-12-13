@@ -25,7 +25,7 @@ For example, if the library is `D:\SteamLibrary`, open `D:\SteamLibrary\steamapp
 
 ## 2. Extract the launcher
 
-Open [Releases](https://github.com/chrislitality-svg/all-under-heaven-release/releases). Find **1.0.5E**, expand **Assets** and download **`AUH_1.0.5E_launcher_patch_v3.zip`**. Skip the automatic **Source code** archives.
+Open [Releases](https://github.com/chrislitality-svg/all-under-heaven-release/releases). Find **1.0.5E**, expand **Assets** and download **`AUH_1.0.5E_launcher_patch_v3.1.zip`**. Skip the automatic **Source code** archives.
 
 Right-click the ZIP and choose **Extract All**. Any folder works. Keep it in place for the shortcut, log collector and uninstaller. Open the extracted folder and find `开始游戏.bat`. If you only see `开始游戏`, turn on **File name extensions** under **View** in File Explorer.
 

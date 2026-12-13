@@ -25,7 +25,7 @@
 
 ## 第二步，解压启动补丁
 
-打开 [GitHub 发布页](https://github.com/chrislitality-svg/all-under-heaven-release/releases)，找到 **1.0.5E**，展开 **Assets**，下载 **`AUH_1.0.5E_launcher_patch_v3.zip`**。跳过名为 **Source code** 的源码压缩包。
+打开 [GitHub 发布页](https://github.com/chrislitality-svg/all-under-heaven-release/releases)，找到 **1.0.5E**，展开 **Assets**，下载 **`AUH_1.0.5E_launcher_patch_v3.1.zip`**。跳过名为 **Source code** 的源码压缩包。
 
 右键点压缩包，选“全部解压缩”。可以解压到任意文件夹。请保留这个文件夹，方便以后用快捷方式启动、收集日志和卸载。打开解压后的文件夹，找到 `开始游戏.bat`。如果只看到“开始游戏”，在资源管理器的“查看”里打开“文件扩展名”。
 
