@@ -1,3 +1,49 @@
+# 1.0.5E B12
+
+Released publicly on Steam Workshop on 16 December.
+
+[Home](README.md) · [Install guide](INSTALL_en.md) · [FAQ](FAQ_en.md) · [简体中文](RELEASE_NOTES_zh.md)
+
+## How to play
+
+1. Subscribe to [天下大同｜世界地图扩展](https://steamcommunity.com/sharedfiles/filedetails/?id=3854234806) on Steam Workshop. Wait for Steam to finish downloading about 14 GB.
+2. Start *Total War: ATTILA* from Steam.
+3. In the official launcher’s mod list, tick **天下大同** (All Under Heaven) and press **Play**. Untick it to play vanilla ATTILA.
+
+For your first run, enable only 天下大同. You don’t need to download a launcher patch, run a batch file or copy anything into the game folder.
+
+**Used the old .bat launcher patch?** Quit after your first game with B12 enabled. Click **是 (Yes)** in the 天下大同 cleanup dialog. It runs your saved uninstaller. If unavailable, it removes only this mod’s old `winmm.dll` and its old packs in `data\`.
+
+Alternatively, run the old patch’s `卸载还原.bat` before your first B12 launch. GitHub’s old launcher releases are historical. The old patch and desktop shortcut are retired.
+
+Quit ATTILA completely and restart before starting another campaign or loading a save from a different campaign. Starting again from the main menu can cause a crash or black screen. We’re working on this engine issue.
+
+## What's new
+
+- Unit models: new models for Northern Wei, Eastern Jin and Later Liang, with armour and colours redone per state.
+- Settlements: new city models across the Central Plains and Jiangnan.
+- Wall rings: fixed the campaign-map wall rings of 84 eastern cities (armies used to walk inside them).
+- Tibet map: on the Tab strategic map, the Tibetan plateau borders now match the campaign map. The two updated place names are Yangtong and Maoniu Frontier.
+- Port sieges: coastal port cities (e.g. Donglai) now use port siege maps, so fleets can join the battle.
+- Faction select: emblems no longer jump from one row to two.
+- Custom battle: land and naval battles list only factions with a general. The list no longer jumps. Chapter text points to the I–IV tabs for bonus objectives.
+- Interface: 15 kinds of buttons and tabs are back to the vanilla look, so disabled buttons are easier to tell apart.
+- AI: eastern states research tier-3 units and build tier-3 buildings earlier, and spend money to recruit tier-3 elite troops.
+- Faster end turn: smarter AI for nomad factions looking for land. AI turns are clearly shorter (Eastern Jin test: about 54 s down to 40 s).
+
+## Eight settlement-change mechanics restored
+
+When a settlement is captured, razed, gifted or lost to rebels, these now update: refugee public order, Song northern-expedition targets, imperium and army cap, Northern Wei's Chang'an and capital-region bonus, Eastern Jin taking Chang'an (the Guanzhong event), the Battle of Canhebei, lost capital and temporary court, and the Rouran revival.
+Old saves keep working. Timers start from the first settlement change after loading.
+
+## Credits
+
+With reference to several mods by Earl. Some unit model parts are used with permission from Han Expedition to the West (by 今夜的熊猫, unit models by 北极牧羊). Building models by YK. Chinese glyphs from the Jianjia font.
+
+---
+
+> B12 supersedes the older launcher-patch installation steps. Follow the [B12 installation guide](INSTALL_en.md).
+
 # All Under Heaven (天下大同) 0.1.0 (Mac) — First Public Beta Release Notes
 
 > [中文发布说明](https://github.com/chrislitality-svg/all-under-heaven-release/blob/main/RELEASE_NOTES_zh.md) · [Install Guide](https://github.com/chrislitality-svg/all-under-heaven-release/blob/main/INSTALL_en.md) · [FAQ](https://github.com/chrislitality-svg/all-under-heaven-release/blob/main/FAQ_en.md) · [Open-Source Toolkit](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit)

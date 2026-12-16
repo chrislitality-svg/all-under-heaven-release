@@ -110,6 +110,7 @@ Music: All The Tea In China by Shane Ivers - https://www.silvermansound.com
 
 ## 六、其他致谢
 
+- 参考了 Earl 的多个模组。With reference to several mods by Earl.
 - The Creative Assembly 与 SEGA —— 原作《Total War: ATTILA》。
 - Feral Interactive —— macOS 移植。
 - 所有音乐作者，以及 Free Music Archive、Wikimedia Commons、incompetech、Silverman Sound、Scott Buckley、Purple Planet Music、韩国著作权委员会「공유마당（共享玛当）」等开放授权平台。
