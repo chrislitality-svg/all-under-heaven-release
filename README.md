@@ -1,71 +1,76 @@
 # All Under Heaven · 天下大同
 
-**1.0.5E · Steam Workshop edition** · English / [简体中文](README_zh.md)
+**1.0.5E B12 · Steam Workshop edition** · English / [简体中文](README_zh.md)
 
 All Under Heaven extends the *Total War: ATTILA* campaign map from Rome to Japan, bringing Eastern Jin and the Rouran into the struggle for power in AD 395.
 
 ![Windows](https://img.shields.io/badge/platform-Windows-0969da)
 [![Free, non-commercial](https://img.shields.io/badge/mod-Free%20%2F%20Non--Commercial-276749)](CREDITS.md)
-[![Open-source patch](https://img.shields.io/badge/patch-open--source-6046a8)](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit/tree/main/tools/winmm_proxy)
+[![Open-source patch](https://img.shields.io/badge/patch-open--source-6046a8)](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit/tree/main/tools/auh_tick)
 
 ![East Asia on the All Under Heaven campaign map](img/hero.jpg)
 
 > [!TIP]
-> **Bug reports & suggestions:** please use our [feedback form (Feishu)](https://my.feishu.cn/share/base/form/shrcn8ZKxtxgI9bcnF27x7msNof). Attach the log ZIP from `收集日志.bat` (Collect Logs) and a screenshot. You can also open a GitHub Issue.
+> Use the [Feishu feedback form](https://my.feishu.cn/share/base/form/shrcn8ZKxtxgI9bcnF27x7msNof). Attach a screenshot and `%LOCALAPPDATA%\xiyu\patch.log`. Press **Win + R**, paste `%LOCALAPPDATA%\xiyu` and press **Enter**.
 
 ## How to play (3 steps)
 
-> [!IMPORTANT]
-> **The Workshop item is still hidden.** Both downloads will be available when the Workshop edition launches. The mod adds Chinese text. There is no full English translation yet.
->
-> 1. **Subscribe** to [天下大同｜世界地图扩展 on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854234806). Wait for Steam to finish downloading the mod.
-> 2. **Get the launcher.** Open [GitHub Releases](https://github.com/chrislitality-svg/all-under-heaven-release/releases). Under **Assets**, download `AUH_1.0.5E_launcher_patch_v3.1.zip`. Right-click it and choose **Extract All**. Pick any folder you can keep.
-> 3. **Double-click `开始游戏.bat` (Start Game) once** in the extracted folder. It finds the packs in `<Steam library>\steamapps\workshop\content\325610\3854234806\`, checks their SHA-256 hashes, installs `winmm.dll` in the game folder, enables the mod and launches ATTILA. **Use the desktop shortcut next time.**
+1. Subscribe to [天下大同｜世界地图扩展](https://steamcommunity.com/sharedfiles/filedetails/?id=3854234806) on Steam Workshop. Wait for Steam to finish downloading about 14 GB.
+2. Start *Total War: ATTILA* from Steam.
+3. In the official launcher’s mod list, tick **天下大同** (All Under Heaven) and press **Play**. Untick it to play vanilla ATTILA.
 
-[Installation and removal](INSTALL_en.md) · [FAQ and crash reports](FAQ_en.md) · [Project website](https://www.huyicun.cloud/theword/)
+For your first run, enable only 天下大同. You don’t need to download a launcher patch, run a batch file or copy anything into the game folder.
 
-**Requirements** · You need the 32-bit Steam version of *Total War: ATTILA* on Windows. It also runs on 64-bit Windows. Mac is a development platform only. Disable other mods for your first run. If you use Mat’s `xinput1_3.dll` or already have a `winmm.dll`, [check for conflicts](INSTALL_en.md#before-you-install) before installing.
+Look for **AUH 1.0.5E B12** on the main menu. Hover over it to see the game build.
 
-## What to try in 1.0.5E
+[Installation and removal](INSTALL_en.md) · [FAQ](FAQ_en.md) · [Release notes](RELEASE_NOTES_en.md) · [Project website](https://www.huyicun.cloud/theword/)
 
-Start a new campaign and keep your old saves. Compatibility with earlier campaigns is unconfirmed.
+Use the 32-bit Steam version of *Total War: ATTILA* on Windows. It also runs on 64-bit Windows. Mac is for development only. The new text is in Chinese. A full English translation is still unavailable.
 
-- **Lead the Rouran.** You start with three armies and no settlements. Put your leader’s army in encampment stance to recruit. Save often, as with any beta.
-- **Watch the northern frontier.** In a single-player campaign as another faction, look for the report `漠北风起` from turn 29. The Rouran begin declaring war on their neighbours.
-- **Choose where to fight.** In historical battles such as Canhe Slope, reinforcements gather near their own side’s towns. You can advance, hold your ground or withdraw.
-- **Expand your cities.** Try opening a fourth building slot in Chengdu or a fifth in Jiankang. Both cost five growth points in a fresh campaign.
-- **Check upkeep before recruiting.** Eastern land units now have seven cost tiers. Cataphracts have their own tier.
+**Used the old .bat launcher patch?** Quit after your first game with B12 enabled. Click **是 (Yes)** in the 天下大同 cleanup dialog. It runs your saved uninstaller. If unavailable, it removes only this mod’s old `winmm.dll` and its old packs in `data\`.
 
-The new westward and eastward campaigns for the Huns are **paused** while we work on stability. You can still play the original Huns.
+Alternatively, run the old patch’s `卸载还原.bat` before your first B12 launch. GitHub’s old launcher releases are historical. The old patch and desktop shortcut are retired.
 
-## Why does the map need a patch?
+## What to try in 1.0.5E B12
 
-The wider map exceeds the engine’s limits for route planning and battle terrain. Steam Workshop distributes the game content but cannot host the required `.dll` and `.bat` files. That is why you need both downloads.
+- Bring a fleet to a port siege at Donglai.
+- Compare the new armour and colours of Northern Wei, Eastern Jin and Later Liang. Visit the new cities in the Central Plains and Jiangnan. Wall rings were corrected for 84 eastern cities.
+- Press Tab to check the Tibetan plateau borders and find Yangtong and Maoniu Frontier.
+- Play Eastern Jin and watch when eastern rivals recruit tier-3 elites. In an Eastern Jin test, AI turns fell from about 54 seconds to 40 seconds.
 
-The launcher installs files. The DLL changes the running engine **in memory only**. It leaves the game executable untouched, does not interfere with DRM and has no network, keyboard or mouse hooks. You can [read the source and build it yourself](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit/tree/main/tools/winmm_proxy).
+Old saves still work. Timers for the eight restored mechanics start with the first settlement change after loading.
 
-[Verify the extracted DLL](INSTALL_en.md#verify-the-dll) against this reproducible SHA-256 for **`winmm.dll`** in 1.0.5E. The ZIP has a different hash.
+## Why does the map need a DLL?
+
+Steam downloads the packs and `auh_tick.dll` together. The DLL sits at the root of the Workshop item. When you tick 天下大同, the mod’s own main-menu Lua script loads it from this location. Untick the mod and the DLL never loads.
+
+`<Steam library>\steamapps\workshop\content\325610\3854234806\auh_tick.dll`
+
+The same patch as before adjusts engine limits for route planning, battle maps and region counts in memory only. It changes no game files, leaves DRM alone and has no network, keyboard or mouse hooks. [Read the source](https://github.com/chrislitality-svg/total-war-attila-map-mod-toolkit/tree/main/tools/auh_tick) · [Verify the DLL](INSTALL_en.md#verify-the-dll)
+
+Reproducible SHA-256 for B12’s `auh_tick.dll`
 
 ```text
-249bc0d999cf35c2cce1b85406c9a34cddd586760906f55b0ffbd4c2bf70f64d
+9c9f303fcbe8bc974505623305909e1c9b7e8a165bca064ac3d8b3930ad4407f
 ```
 
 ## Quick fixes
 
 | What you see | What to do |
 | --- | --- |
-| ATTILA closes as a campaign loads | Check for `winmm.dll` next to `Attila.exe`. A missing or inactive patch can cause this. Check the latest entry in `%LOCALAPPDATA%\xiyu\patch.log`. |
-| Chinese characters appear as squares | Disable other font mods. Wait for Steam to finish and run `开始游戏.bat` again to check the font files. |
-| You want to start or load a campaign after a custom battle | Quit ATTILA completely and use the desktop shortcut to restart first. Returning to the main menu can cause a crash. |
-| The game hangs or crashes | Before restarting, run `收集日志.bat` (Collect Logs). It saves a ZIP on the desktop. [How to report a problem](FAQ_en.md#how-do-i-collect-logs) |
+| 天下大同 is missing from the launcher | Wait for the download to finish. Press **Refresh** or reopen the launcher from your Steam library. |
+| Crash or black screen when switching campaigns | Quit ATTILA completely and restart before starting another campaign or loading a save from a different campaign. Starting again from the main menu can cause a crash or black screen. We’re working on this engine issue. |
+| Eastern portraits are missing | Set **Options → Graphics → Advanced → Porthole Quality** to **2D**. |
+| Chinese characters appear as squares | Disable other font and translation mods. Let Steam finish downloading and restart. |
+| The intro looks familiar | The intro and cutscenes use the original films. |
 
 ## Return to the base game
 
-Quit ATTILA and its launcher. Run `卸载还原.bat` (Uninstall and Restore), then unsubscribe on Steam. Removing this mod’s `winmm.dll` from the game folder restores the original engine on the next launch. [Remove the installed packs too](INSTALL_en.md#uninstall) before starting a vanilla campaign.
+Quit the game. Untick 天下大同 in the official launcher and press **Play**. To remove the download, unsubscribe on Steam Workshop.
 
 ## Credits
 
-Thanks to **今夜的熊猫** for permission to use models and for helping identify their creators, and to **蒹葭汉化** for Chinese glyphs. Font credits include Jianjia (蒹葭), LXGW WenKai (霞鹜文楷) and Source Han Serif (思源宋体). Thanks also to the authors of `patch_cn` and `mods_cn_jlfont` for their work on earlier versions.
+Thanks to **今夜的熊猫** for permission to use models and for helping identify their creators, and to **蒹葭汉化** for Chinese glyphs. Font credits include Jianjia (蒹葭), LXGW WenKai (霞鹜文楷) and Source Han Serif (思源宋体). Thanks also to the authors of `patch_cn` and `mods_cn_jlfont` for their work on earlier versions. With reference to several mods by Earl.
 
 See [CREDITS.md](CREDITS.md) for individual licences, source links and contributors. This free, non-commercial fan project is independent of Creative Assembly, SEGA and Feral Interactive.
 
